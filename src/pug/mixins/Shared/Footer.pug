@@ -1,0 +1,48 @@
+mixin Footer
+  +Section.pt-0
+    .row.justify-content-between
+      .col-lg-6.col-sm-12
+        a(href="index.html")
+          img(src=`${CWD}assets/img/cat-logo-footer.svg`, alt="Funny gray cat wearing oversized glasses").img-fluid.mt-5.mb-4
+        p.w-lg-75.text-gray Mdnroh is a cozy corner for curious cats and the people who adore them. Find care tips, play ideas, and ways to help cats thrive.
+      .col-lg-2.col-sm-4
+        h3.fw-bold.fs-1.mt-5.mb-4 Cat corner
+        ul.list-unstyled
+          li.my-3.col-md-4
+            a(href="#", data-footer-error="true", data-bs-toggle="modal", data-bs-target="#footer-error-modal", aria-haspopup="dialog") Home
+          li.my-3
+            a(href="#", data-footer-error="true", data-bs-toggle="modal", data-bs-target="#footer-error-modal", aria-haspopup="dialog") Toys & treats
+          li.my-3
+            a(href="#", data-footer-error="true", data-bs-toggle="modal", data-bs-target="#footer-error-modal", aria-haspopup="dialog") Cat care
+      .col-lg-2.col-sm-4
+        h3.fw-bold.fs-1.mt-5.mb-4 Paw-sibilities
+        ul.list-unstyled
+          li.my-3
+            a(href="#", data-footer-error="true", data-bs-toggle="modal", data-bs-target="#footer-error-modal", aria-haspopup="dialog") Home
+          li.my-3
+            a(href="#", data-footer-error="true", data-bs-toggle="modal", data-bs-target="#footer-error-modal", aria-haspopup="dialog") Adoption
+            span.py-1.px-2.rounded-2.fw-bold.text-dark.ms-2(style="background-color: #ffeb00 !important") Adopt!
+          li.my-3
+            a(href="#", data-footer-error="true", data-bs-toggle="modal", data-bs-target="#footer-error-modal", aria-haspopup="dialog") Volunteer
+      .col-lg-2.col-sm-4
+        h3.fw-bold.fs-1.mt-5.mb-4 Cat resources
+        ul.list-unstyled
+          li.mb-3
+            a(href="#", data-footer-error="true", data-bs-toggle="modal", data-bs-target="#footer-error-modal", aria-haspopup="dialog") Home
+          li.mb-3
+            a(href="#", data-footer-error="true", data-bs-toggle="modal", data-bs-target="#footer-error-modal", aria-haspopup="dialog") Care guides
+          li.mb-3
+            a(href="#", data-footer-error="true", data-bs-toggle="modal", data-bs-target="#footer-error-modal", aria-haspopup="dialog") Cat FAQs
+    p.text-gray All paws reserved.
+    #footer-error-modal.modal.fade(tabindex="-1" aria-labelledby="footer-error-title" aria-hidden="true")
+      .modal-dialog.modal-dialog-centered
+        .modal-content.border-0.rounded-4.shadow-lg.overflow-hidden
+          .modal-body.position-relative.text-center.p-4.p-md-5(style="background: linear-gradient(135deg, #fff8e8 0%, #eff8f2 100%);")
+            button.btn-close.position-absolute.top-0.end-0.m-3(type="button" aria-label="Close" data-bs-dismiss="modal")
+            img(src=`${CWD}assets/img/home/cat-nap.svg`, alt="A sleepy cat curled up for a nap").img-fluid.mb-3(style="max-width: 200px;")
+            span.d-inline-flex.align-items-center.gap-2.badge.bg-warning.text-dark.rounded-pill.px-3.py-2.mb-3
+              span.fs-2.fw-bold(data-footer-error-code) HTTP 404
+              span.fs-1(data-footer-error-title) Not Found
+            h2.fs-3.fw-bold.mb-3 A tiny cat-astrophe!
+            p.text-gray.mb-4(data-footer-error-message) The page wandered off after a laser dot.
+            button.btn.btn-dark.rounded-pill.px-4(type="button" data-bs-dismiss="modal") Back to browsing

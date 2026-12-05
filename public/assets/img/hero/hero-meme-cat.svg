@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="494" height="423" viewBox="0 0 494 423" role="img" aria-labelledby="title">
+  <title id="title">Funny cat meme: I came for the treats, stayed for the naps</title>
+  <rect x="4" y="4" width="486" height="415" rx="22" fill="#fff" stroke="#dce8e7" stroke-width="8"/>
+  <text x="247" y="53" fill="#101820" font-family="Arial Black, Impact, sans-serif" font-size="29" font-weight="900" text-anchor="middle">I CAME FOR THE TREATS</text>
+  <path d="M111 144 136 83l53 39c37-14 80-14 117 0l53-39 25 61c18 20 28 45 28 71 0 58-54 93-151 93s-151-35-151-93c0-26 10-51 28-71Z" fill="#f3a64a" stroke="#263238" stroke-width="8" stroke-linejoin="round"/>
+  <path d="m125 120 46 28m198-28-46 28" fill="none" stroke="#263238" stroke-width="7" stroke-linecap="round"/>
+  <path d="M170 203c0-19 10-31 27-31s27 12 27 31-10 29-27 29-27-10-27-29Zm100 0c0-19 10-31 27-31s27 12 27 31-10 29-27 29-27-10-27-29Z" fill="#fff" stroke="#263238" stroke-width="6"/>
+  <ellipse cx="211" cy="210" rx="8" ry="13" fill="#263238"/>
+  <ellipse cx="291" cy="210" rx="8" ry="13" fill="#263238"/>
+  <path d="m238 239 9 8 9-8-9-8Z" fill="#e86b79" stroke="#263238" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M247 248c-1 12-18 17-28 4m28-4c1 12 18 17 28 4" fill="none" stroke="#263238" stroke-width="5" stroke-linecap="round"/>
+  <path d="m205 246-61-12m61 28-62 6m199-22 61-12m-61 28 62 6" fill="none" stroke="#263238" stroke-width="4" stroke-linecap="round"/>
+  <path d="M183 307c17-17 43-25 64-25s47 8 64 25l-9 24H192Z" fill="#f3a64a" stroke="#263238" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M247 282v48" stroke="#263238" stroke-width="5"/>
+  <path d="m102 183-16 7m323-7 16 7M96 276l-17-2m337 2 17-2" stroke="#f4cf4d" stroke-width="8" stroke-linecap="round"/>
+  <text x="247" y="379" fill="#101820" font-family="Arial Black, Impact, sans-serif" font-size="26" font-weight="900" text-anchor="middle">STAYED FOR THE NAPS</text>
+</svg>

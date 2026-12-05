@@ -1,0 +1,24 @@
+mixin Numbers
+  -
+    const numbers = [
+      {
+        number: "18",
+        title:'toe beans on most cats'
+      },
+      {
+        number: "16",
+        title:'hours a day cats may snooze'
+      },
+      {
+        number: "9",
+        title:'legendary lives, give or take'
+      },
+    ]
+  +Section.bg-dark
+    p.text-center.text-light The feline facts
+    h1.text-center.text-white.w-lg-75.mx-auto.fs-xl-6.fs-lg-4.fs-3 A few numbers that make life with cats special.
+    .row.mt-5
+      each number in numbers
+        .col-md-4.col-sm-6.text-center
+          h1.text-success.fs-5.fs-md-6.fs-lg-7.fs-xl-9= number.number
+          p.text-light.fs-2= number.title

@@ -1,0 +1,34 @@
+mixin Values
+  -
+    const values = [
+      {
+        title:"Kindness comes first.",
+        description:"Every cat deserves patient, gentle care and a safe place to call home.",
+        img:`${CWD}assets/img/home/cat-care.svg`,
+        alt:"A happy cat enjoying a meal"
+      },
+      {
+        title:"Curiosity should be encouraged.",
+        description:"Play, exploration, and cozy places to hide help cats feel secure and confident.",
+        img:`${CWD}assets/img/home/cat-play.svg`,
+        alt:"A playful cat chasing a toy"
+      },
+      {
+        title:"Better care grows when we share.",
+        description:"We pass along practical knowledge to help cats and their people thrive together.",
+        img:`${CWD}assets/img/home/cat-nap.svg`,
+        alt:"A sleepy cat curled up on a cushion"
+      },
+    ]
+  +Section.bg-dark
+    .px-xl-8.px-md-5.px-3
+      p.text-light.fs-1 Our values
+      h1.text-white.fs-lg-6.fs-md-4.fs-3.my-lg-4.my-3 What we believe
+      p.text-light.w-lg-75.fs-1 A happy cat starts with kindness, room to explore, and people who care.
+      each value in values
+        .row.mt-5
+          .col-md-3
+            img(src=value.img, alt=value.alt).img-fluid
+          .col-md-9.mt-2.mb-md-0
+            h1.text-white.fs-2.fs-lg-3.my-2= value.title
+            p.text-light.fs-1= value.description

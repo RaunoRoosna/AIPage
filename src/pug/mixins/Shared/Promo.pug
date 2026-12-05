@@ -1,0 +1,14 @@
+mixin Promo
+  +Section("container bg-dark overflow-hidden rounded-1")
+    +Background({
+      image: `${CWD}assets/img/promo/promo-bg.png`,
+    })
+    .px-5.py-7.position-relative
+      h1.text-center.w-lg-75.mx-auto.fs-lg-6.fs-md-4.fs-3.text-white Join the Mdnroh Cat Nap Club for tips, tales, and treats.
+      form(data-cat-club-form)
+        .row.justify-content-center.mt-5
+          .col-auto.w-100.w-lg-50
+            input(type='email', name="email", placeholder="Your email for cat updates", aria-label="Your email for cat updates", autocomplete="email", required).form-control.mb-2.border-light.fs-1
+          .col-auto.mt-2.mt-lg-0
+            button.btn.btn-success.text-dark.fs-1(type="submit") Join the cat club
+        p.text-center.text-white.mt-3(role="status" aria-live="polite" data-cat-club-status hidden) Thanks for your interest! This demo isn't connected to an email list yet.

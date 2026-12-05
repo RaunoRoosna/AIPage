@@ -1,0 +1,20 @@
+mixin BlogHero
+  +Section
+    .border-bottom.border-dark.py-7
+      p.text-dark.text-center.fs-1 The Mdnroh cat journal
+      h1.text-center.fs-lg-7.fs-md-4.fs-3.text-dark.mb-5 Stories for curious cat people
+      .row.align-items-center.gx-xl-7
+        .col-lg-6.text-center
+          a(href="https://theonion.com/latest/", target="_blank", rel="noopener noreferrer", data-random-onion-article="true")
+            img(src=`${CWD}assets/img/home/cat-care.svg`, alt="A happy cat enjoying a meal").img-fluid.rounded-2(style="aspect-ratio: 5 / 4; object-fit: cover;")
+        .col-lg-6.mt-5.mt-lg-0.text-center.text-lg-start
+          .d-flex.align-items-center.justify-content-center.justify-content-lg-start.gap-3
+            a(href="#")
+              p.fw-bold.mb-0.text-black Cat care
+            p.mb-0 December 5, 2026
+          a(href="https://theonion.com/latest/", target="_blank", rel="noopener noreferrer", data-random-onion-article="true")
+            h1.fs-xl-6.fs-md-4.fs-3.my-3 The everyday guide to a happy, healthy cat
+          .d-flex.align-items-center.justify-content-center.justify-content-lg-start.gap-2
+            img(src=`${CWD}assets/img/home/cat-avatar-miso.svg`, alt="Miso the gray cat").img-fluid.rounded-circle
+            a(href="#")
+              p.mb-0 Miso

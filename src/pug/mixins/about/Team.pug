@@ -1,0 +1,34 @@
+mixin Team
+  -
+    const team = [
+      {
+        name:"Michael Scott",
+        wiki:"https://en.wikipedia.org/wiki/Michael_Scott_(The_Office)",
+        designation:"Regional Manager",
+        img: "https://upload.wikimedia.org/wikipedia/commons/e/e7/Carell07.jpg"
+      },
+      {
+        name:"Dwight Schrute",
+        wiki:"https://en.wikipedia.org/wiki/Dwight_Schrute",
+        designation:"Assistant to the Regional Manager",
+        img: "https://upload.wikimedia.org/wikipedia/commons/c/ca/RainnWilson08.jpg"
+      },
+      {
+        name:"Pam Beesly",
+        wiki:"https://en.wikipedia.org/wiki/Pam_Beesly",
+        designation:"Office Administrator",
+        img: "https://upload.wikimedia.org/wikipedia/commons/5/53/Jenna_Fischer.jpg"
+      },
+    ]
+  +Section
+    .px-xl-8.px-md-5.px-3
+      p.text-gray.fs-1 Our team
+      h1.text-black.fs-lg-6.fs-md-4.fs-3.my-4 The leadership team
+      p.text-gray.fs-1.w-lg-75 This crew brings different strengths to the table, but shares one goal: making life better for cats and the people who love them.
+    .row.mt-7
+      each member in team
+        .col-md-4.col-sm-6.mb-5.mb-lg-0.text-center.text-sm-left
+          img(src=member.img, alt=`${member.name} character portrait`, style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover").img-fluid
+          h1.fs-3.mt-3
+            a.text-reset.text-decoration-none(href=member.wiki)= member.name
+          p.fs-1= member.designation

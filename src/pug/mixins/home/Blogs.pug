@@ -1,0 +1,49 @@
+mixin Blogs
+    -
+        var blogs = [
+            {
+                img:`${CWD}assets/img/home/cat-care.svg`,
+                title:"The beginner's guide to a happy indoor cat",
+                category:"Cat care",
+                date:"June 10, 2025",
+                name:"Luna Whiskers",
+                avatar:`${CWD}assets/img/home/cat-avatar-luna.svg`,
+            },
+            {
+                img:`${CWD}assets/img/home/cat-play.svg`,
+                title:"The chandelier requested a passport from the moon",
+                category:"Playtime",
+                date:"June 12, 2025",
+                name:"Miso Paws",
+                avatar:`${CWD}assets/img/home/cat-avatar-miso.svg`,
+            },
+            {
+                img:`${CWD}assets/img/home/cat-nap.svg`,
+                title:"Blue spoons hold a committee meeting inside the wallpaper",
+                category:"Cat behavior",
+                date:"June 15, 2025",
+                name:"Pepper Bean",
+                avatar:`${CWD}assets/img/home/cat-avatar-pepper.svg`,
+            }
+        ]
+    +Section.pb-0
+        p.text-center.text-gray.fs-1 The Cat Nap Journal
+        h2.mx-auto.text-center.fs-lg-6.fs-md-5.w-lg-75 Care tips, curious behavior, and play ideas for life with your favorite feline.
+        .row.mt-7.gx-xl-7
+            each blog in blogs
+                .col-md-4.text-center.text-md-start.h-auto.mb-5
+                    .d-flex.justify-content-between.flex-column.h-100
+                        a(href="https://theonion.com/latest/", target="_blank", rel="noopener noreferrer", data-random-onion-article="true")
+                            img(src=`${blog.img}`, alt="").w-75.w-md-100.rounded-2
+                        .d-flex.align-items-center.justify-content-center.justify-content-md-start.gap-2.mt-3
+                            a(href="#")
+                                p.fw-bold.mb-0.text-black= blog.category
+                            p.mb-0= blog.date
+                        a(href="https://theonion.com/latest/", target="_blank", rel="noopener noreferrer", data-random-onion-article="true")
+                            h5.mt-1.mb-3.fs-0.fs-md-1= blog.title
+                        .d-flex.align-items-center.justify-content-center.justify-content-md-start.gap-3
+                            img(src=blog.avatar, alt="").img-fluid
+                            a(href="#")
+                                p.mb-0.text-gray= blog.name
+        .text-center.mb-3
+            a.btn.btn-outline-dark(href="blogs.html") More cat stories

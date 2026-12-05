@@ -1,0 +1,34 @@
+mixin Services
+    -
+        var services = [
+            {
+                img:`${CWD}assets/img/home/cat-care.svg`,
+                title:"Cat care made simple",
+                description:"Easy tips for healthy coats, happy paws, and longer naps.",
+                link:"Read cat care tips"
+            },
+            {
+                img:`${CWD}assets/img/home/cat-play.svg`,
+                title:"Play that sparks curiosity",
+                description:"Fresh games for busy paws, curious kittens, and fewer 3 a.m. zoomies.",
+                link:"Find play ideas"
+            },
+            {
+                img:`${CWD}assets/img/home/cat-nap.svg`,
+                title:"A better life for every cat",
+                description:"Find ways to help cats feel safe, loved, and right at home.",
+                link:"Support cat adoption"
+            }
+        ]
+    +Section
+        p.text-center.fs-1 For feline fans
+        h2.mx-auto.text-center.fs-lg-6.fs-md-5.w-lg-75 Everything for the cats who rule our homes.
+        .row.gx-xl-7.mt-5
+            each service in services
+                .col-md-4.mb-6.mb-md-0.text-center.text-md-start
+                    img(src=`${service.img}`, alt=service.title).w-50.w-md-100
+                    h4.mt-3.my-1= service.title
+                    p.fs-1.mb-0= service.description
+                    a(href="#").text-dark.fs-1.pb-2.fw-bold.border-black.border-bottom.text-decoration-none
+                        span= service.link
+                        i.fa-solid.fa-arrow-right.ms-2

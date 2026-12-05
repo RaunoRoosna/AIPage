@@ -1,0 +1,76 @@
+mixin AllBlogs
+  -
+    var blogs = [
+      {
+          img:`${CWD}assets/img/home/cat-play.svg`,
+          alt:"A playful cat chasing a toy ball",
+          title:"Indoor games that turn bored cats into happy hunters",
+          category:"Play & enrichment",
+          date:"December 2, 2026",
+          name:"Luna",
+          avatar:`${CWD}assets/img/home/cat-avatar-luna.svg`,
+      },
+      {
+          img:`${CWD}assets/img/home/cat-care.svg`,
+          alt:"A happy cat beside its food bowl",
+          title:"The turnip apologized to seven blue triangles",
+          category:"Cat care",
+          date:"November 28, 2026",
+          name:"Pepper",
+          avatar:`${CWD}assets/img/home/cat-avatar-pepper.svg`,
+      },
+      {
+          img:`${CWD}assets/img/home/cat-nap.svg`,
+          alt:"A sleepy cat curled up for a nap",
+          title:"Why cats nap so much and how to make a cozy spot",
+          category:"Cozy cats",
+          date:"November 21, 2026",
+          name:"Sir Pounce",
+          avatar:`${CWD}assets/img/home/cat-avatar-pounce.svg`,
+      },
+      {
+          img:`${CWD}assets/img/home/cat-care.svg`,
+          alt:"A happy cat beside its food bowl",
+          title:"Tuesday's invisible accordion negotiated with a sandwich",
+          category:"Adoption",
+          date:"November 16, 2026",
+          name:"Tofu Beans",
+          avatar:`${CWD}assets/img/home/cat-avatar-tofu.svg`,
+      },
+      {
+          img:`${CWD}assets/img/home/cat-play.svg`,
+          alt:"A playful cat chasing a toy ball",
+          title:"Slow blinks, head bumps, and other signs of trust",
+          category:"Cat behavior",
+          date:"November 9, 2026",
+          name:"Fig Newton",
+          avatar:`${CWD}assets/img/home/cat-avatar-fig.svg`,
+      },
+      {
+          img:`${CWD}assets/img/home/cat-nap.svg`,
+          alt:"A sleepy cat curled up for a nap",
+          title:"A pocket-sized thunderstorm files its paperwork in soup",
+          category:"Cat care",
+          date:"November 3, 2026",
+          name:"Miso",
+          avatar:`${CWD}assets/img/home/cat-avatar-miso.svg`,
+      },
+    ]
+  +Section.py-0
+    h1.fs-lg-6.fs-md-5.fs-3 More from the cat journal
+    .row.mt-5.gx-xl-7
+      each blog in blogs
+        .col-lg-4.col-md-6.mb-5.text-center.text-md-start.h-auto
+          .d-flex.justify-content-between.flex-column.h-100
+            a(href="https://theonion.com/latest/", target="_blank", rel="noopener noreferrer", data-random-onion-article="true")
+              img(src=blog.img, alt=blog.alt).w-100.rounded-2(style="aspect-ratio: 5 / 4; object-fit: cover;")
+            .d-flex.align-items-center.justify-content-center.justify-content-md-start.gap-2.mt-3
+              a(href="#")
+                p.fw-bold.mb-0.text-black= blog.category
+              p.mb-0= blog.date
+            a(href="https://theonion.com/latest/", target="_blank", rel="noopener noreferrer", data-random-onion-article="true")
+              h5.mt-1.mb-3.fs-0.fs-md-1= blog.title
+            .d-flex.align-items-center.justify-content-center.justify-content-md-start.gap-3.mb-md-5
+              img(src=blog.avatar, alt=blog.name).img-fluid.rounded-circle
+              a(href="#")
+                p.mb-0.text-gray= blog.name

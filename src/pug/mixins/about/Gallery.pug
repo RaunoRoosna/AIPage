@@ -1,0 +1,18 @@
+mixin Gallery
+  -
+    const galleryCats = [
+      { img:`${CWD}assets/img/home/cat-care.svg`, alt:"A happy cat enjoying a meal" },
+      { img:`${CWD}assets/img/home/cat-play.svg`, alt:"A playful cat chasing a toy" },
+      { img:`${CWD}assets/img/home/cat-nap.svg`, alt:"A sleepy cat curled up on a cushion" },
+      { img:`${CWD}assets/img/home/cat-avatar-luna.svg`, alt:"Luna, an orange cat" },
+      { img:`${CWD}assets/img/home/cat-avatar-pounce.svg`, alt:"Sir Pounce, a blue-gray cat" },
+    ]
+  +Section.pb-0
+    .gallery-wraper
+      each cat in galleryCats
+        .img-wraper
+          img(src=cat.img, alt=cat.alt).img-fluid
+    .px-xl-8.px-md-5.px-3.py-8
+      p.fs-1 The story behind Mdnroh
+      h1.fs-lg-6.fs-md-4.fs-3.my-4 Built for people who think every day is better with a cat nearby.
+      p.fs-1 We started with one simple idea: cats deserve happy, healthy lives, and their humans deserve a little help along the way. Mdnroh brings together practical care advice, playful inspiration, and small ways to make every home more welcoming for a cat.

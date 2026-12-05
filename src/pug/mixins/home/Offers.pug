@@ -1,0 +1,45 @@
+mixin FirstOffer
+    +Section
+        .row.align-items-center
+            .col-lg-6.text-center.text-lg-start
+                img(src=`${CWD}assets/img/home/cat-care.svg`, alt="A happy cat enjoying a meal").img-fluid
+            .col-lg-6
+                h1.fs-xl-5.fs-lg-4.fs-3 Everything your cat needs for a happier, healthier life.
+                ul.list-unstyled.my-xl-5.my-3
+                    each item in ["Simple food and wellness tips for every life stage.", "Play ideas that keep clever paws busy.", "Practical advice for safe, cozy spaces."]
+                        li.fs-2.my-4.d-flex.align-items-center.gap-3.text-black
+                            i(class="fa-solid fa-circle-check").fs-4.text-dark
+                            span= item
+                button.btn.btn-dark(type="button" data-bs-toggle="modal" data-bs-target="#cat-care-modal") Explore cat care
+                #cat-care-modal.modal.fade(tabindex="-1" aria-labelledby="cat-care-modal-title" aria-hidden="true")
+                    .modal-dialog.modal-dialog-centered
+                        .modal-content.border-0.rounded-4.shadow-lg.overflow-hidden
+                            .modal-body.position-relative.text-center.p-4.p-md-5(style="background: linear-gradient(135deg, #fff8e8 0%, #eff8f2 100%);")
+                                button.btn-close.position-absolute.top-0.end-0.m-3(type="button" aria-label="Close" data-bs-dismiss="modal")
+                                img(src=`${CWD}assets/img/home/cat-nap.svg`, alt="A sleepy cat curled up for a nap").img-fluid.mb-3(style="max-width: 220px;")
+                                span.d-inline-flex.align-items-center.gap-2.badge.bg-warning.text-dark.rounded-pill.px-3.py-2.mb-3
+                                    span.fs-2.fw-bold HTTP 402
+                                    span.fs-1 Payment Required
+                                h2#cat-care-modal-title.fs-3.fw-bold.mb-3 Paws! This guide is still napping.
+                                p.text-gray.mb-4 Our cat-care vault hasn't been unlocked yet. The treat jar is working on it.
+                                button.btn.btn-dark.rounded-pill.px-4(type="button" data-bs-dismiss="modal") Back to browsing
+
+
+//- second offer
+mixin SecondOffer
+    +Section.pt-8.pt-lg-0
+        .d-flex.flex-column-reverse.flex-lg-row
+            .col-lg-6
+                h1.fs-lg-4.fs-md-3.fs-xl-5.mb-5 Make room for more purrs, zoomies, and sunny-window naps.
+                ul.list-unstyled
+                    li.fs-2.shadow-sm.offer-list-item
+                        i(class="fa-solid fa-leaf").fs-lg-4.fs-3
+                        span Learn what your cat's moods and little signals mean.
+                    li.fs-2.shadow-sm.offer-list-item
+                        i(class="fa-solid fa-eye").fs-lg-4.fs-3
+                        span Build a daily routine around play, food, and rest.
+                    li.fs-2.shadow-sm.offer-list-item
+                        i(class="fa-solid fa-sun").fs-lg-4.fs-3
+                        span Keep curious cats entertained and out of mischief.
+            .col-lg-6.text-center.text-lg-end
+                img(src=`${CWD}assets/img/home/cat-play.svg`, alt="A playful cat chasing a toy").img-fluid

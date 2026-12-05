@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="72" viewBox="0 0 180 72" role="img" aria-labelledby="title">
+  <title id="title">Funny gray cat wearing oversized glasses</title>
+  <path d="M16 35 10 10l26 14c10-4 21-4 31 0L91 10l-6 28c2 16-12 27-35 27S13 53 16 35Z" fill="#b9c3cf" stroke="#263238" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M24 37c0-7 5-11 12-11s12 4 12 11-5 11-12 11-12-4-12-11Zm26 0c0-7 5-11 12-11s12 4 12 11-5 11-12 11-12-4-12-11Zm-2 0h4" fill="none" stroke="#5d4b8a" stroke-width="3"/>
+  <circle cx="36" cy="37" r="3" fill="#263238"/>
+  <circle cx="62" cy="37" r="3" fill="#263238"/>
+  <path d="m46 50 5 4 5-4-5-3Z" fill="#ec6b83"/>
+  <path d="M51 54c-1 5-8 5-10 1m10-1c1 5 8 5 10 1" fill="none" stroke="#263238" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="m34 51-17-4m17 9-17 1m45-6 17-4m-17 9 17 1" fill="none" stroke="#263238" stroke-width="2" stroke-linecap="round"/>
+  <path d="M108 28h58M108 42h46" stroke="#263238" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+</svg>
